@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641390075902",
+    "project_id": "stage-e6d07",
+    "storage_bucket": "stage-e6d07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641390075902:android:b2fb9ec3f133d0b1e2aaaf",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdAerS7YhRy3NajNVhMI8oWSgOQdYHlFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
